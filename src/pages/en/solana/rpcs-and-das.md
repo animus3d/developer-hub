@@ -4,7 +4,7 @@ metaTitle: RPCs, DAS, and RPC Providers on Solana | Guides
 description: Learn about RPCs on the Solana blockchain, how DAS by Metaplex aids in storing and reading data, and find RPC providers for your project.
 # remember to update dates also in /components/products/guides/index.js
 created: '06-16-2024'
-updated: '02-13-2026'
+updated: '12-01-2026'
 keywords:
   - Solana RPC
   - DAS
@@ -155,3 +155,7 @@ These lists are in alphabetical order. Choose the provider that best suits your 
 - [GetBlock](https://getblock.io/)
 - [NOWNodes](https://nownodes.io/)
 - [Syndica](https://syndica.io/)
+
+### Comparing RPC Plans
+
+For offline comparison, download the [Chain.Love Solana JSON snapshot](https://github.com/Chain-Love/chain-love/releases/latest/download/solana.json). In `apis`, use `chain` to select your cluster, `apiType` to distinguish RPC from indexed data, and `historicalData` to compare retention. The snapshot is a starting point, not a DAS compatibility list. If your app uses DAS, confirm the cluster and method support with the provider and try [`getAsset`](/dev-tools/das-api/methods/get-asset) against its endpoint before switching.
